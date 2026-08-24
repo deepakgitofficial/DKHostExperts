@@ -16,7 +16,7 @@ export default function Home() {
       <section className="py-24 relative z-10 -mt-10 lg:-mt-20">
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {hostingProviders.map((provider, index) => (
+            {hostingProviders.slice(0, 4).map((provider, index) => (
               <motion.div
                 key={provider.id}
                 initial={{ opacity: 0, y: 20 }}
@@ -38,7 +38,7 @@ export default function Home() {
             <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">Why Trust DK Host Experts?</h2>
             <p className="text-lg text-slate-500">We do the heavy lifting so you don't have to. Our team tests leading providers rigorously to bring you honest facts.</p>
           </div>
-          
+
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="text-center p-6 bg-slate-50 rounded-2xl border border-slate-100 hover:border-blue-200 hover:shadow-lg transition-all">
               <div className="w-14 h-14 bg-emerald-100 rounded-2xl flex items-center justify-center mx-auto mb-6 text-emerald-600 -rotate-6 shadow-sm border border-emerald-200">
@@ -47,7 +47,7 @@ export default function Home() {
               <h3 className="text-xl font-bold text-slate-900 mb-3">Honest Reviews</h3>
               <p className="text-slate-600 text-sm leading-relaxed">Unbiased, unvarnished write-ups covering both the pros and the real cons.</p>
             </div>
-            
+
             <div className="text-center p-6 bg-slate-50 rounded-2xl border border-slate-100 hover:border-blue-200 hover:shadow-lg transition-all">
               <div className="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-6 text-blue-600 rotate-3 shadow-sm border border-blue-200">
                 <ShieldCheck size={28} />
@@ -55,7 +55,7 @@ export default function Home() {
               <h3 className="text-xl font-bold text-slate-900 mb-3">Trusted Partners</h3>
               <p className="text-slate-600 text-sm leading-relaxed">We only list secure, established platforms that meet our strict reliability standards.</p>
             </div>
-            
+
             <div className="text-center p-6 bg-slate-50 rounded-2xl border border-slate-100 hover:border-blue-200 hover:shadow-lg transition-all">
               <div className="w-14 h-14 bg-amber-100 rounded-2xl flex items-center justify-center mx-auto mb-6 text-amber-600 -rotate-3 shadow-sm border border-amber-200">
                 <Zap size={28} />
@@ -63,7 +63,7 @@ export default function Home() {
               <h3 className="text-xl font-bold text-slate-900 mb-3">Best Price Deals</h3>
               <p className="text-slate-600 text-sm leading-relaxed">Exclusive affiliate discounts help you secure the lowest starting tier prices.</p>
             </div>
-            
+
             <div className="text-center p-6 bg-slate-50 rounded-2xl border border-slate-100 hover:border-blue-200 hover:shadow-lg transition-all">
               <div className="w-14 h-14 bg-indigo-100 rounded-2xl flex items-center justify-center mx-auto mb-6 text-indigo-600 rotate-6 shadow-sm border border-indigo-200">
                 <HelpCircle size={28} />
@@ -88,19 +88,18 @@ export default function Home() {
               See detailed comparison <ArrowRight size={18} />
             </Link>
           </div>
-          
+
           <ComparisonTable />
         </div>
       </section>
 
       {/* CTA Section */}
-      <section className="py-24 bg-blue-600 relative overflow-hidden">
-        {/* Abstract background shapes */}
+      {/* <section className="py-24 bg-blue-950 relative overflow-hidden">
         <div className="absolute inset-0 z-0">
           <div className="absolute top-0 right-0 w-64 h-64 bg-blue-500 rounded-full blur-3xl opacity-50 -translate-y-1/2 translate-x-1/2"></div>
           <div className="absolute bottom-0 left-0 w-96 h-96 bg-blue-700 rounded-full blur-3xl opacity-50 translate-y-1/2 -translate-x-1/4"></div>
         </div>
-        
+
         <div className="container mx-auto px-4 md:px-6 relative z-10 flex flex-col items-center text-center">
           <span className="inline-block px-4 py-1.5 rounded-full bg-white/10 text-white font-semibold text-sm mb-6 border border-white/20 backdrop-blur-md">
             Limited Time Offers Inside
@@ -117,7 +116,7 @@ export default function Home() {
             </Link>
           </div>
         </div>
-      </section>
+      </section> */}
     </div>
   );
 }

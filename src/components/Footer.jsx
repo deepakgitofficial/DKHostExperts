@@ -1,16 +1,20 @@
 import { Link } from "react-router-dom";
 // import { Server, Facebook, Twitter, Instagram, Linkedin } from "lucide-react";
-
+import { IoServer } from "react-icons/io5";
+import { FaFacebook } from "react-icons/fa";
+import { FaTwitter } from "react-icons/fa";
+import { FaLinkedin } from "react-icons/fa";
+import { FaInstagramSquare } from "react-icons/fa";
 export default function Footer() {
   return (
     <footer className="bg-slate-900 border-t border-slate-800 text-slate-300">
-      {/* <div className="container mx-auto px-4 md:px-6 pt-16 pb-8">
+      <div className="container mx-auto px-4 md:px-6 pt-16 pb-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8 mb-12">
-          
+
           <div className="col-span-1 md:col-span-2 lg:col-span-1">
             <Link to="/" className="flex items-center gap-2 mb-4 group">
               <div className="bg-blue-600 text-white p-2 rounded-lg group-hover:bg-blue-700 transition-colors">
-                <Server size={24} />
+                <IoServer size={24} />
               </div>
               <span className="text-xl font-bold tracking-tight text-white">
                 DK Host <span className="text-blue-500">Experts</span>
@@ -21,16 +25,16 @@ export default function Footer() {
             </p>
             <div className="flex gap-4">
               <a href="#" className="p-2 bg-slate-800 rounded-lg text-slate-400 hover:text-white hover:bg-blue-600 transition-colors">
-                <Facebook size={18} />
+                <FaFacebook size={18} />
               </a>
               <a href="#" className="p-2 bg-slate-800 rounded-lg text-slate-400 hover:text-white hover:bg-blue-400 transition-colors">
-                <Twitter size={18} />
+                <FaTwitter size={18} />
               </a>
               <a href="#" className="p-2 bg-slate-800 rounded-lg text-slate-400 hover:text-white hover:bg-pink-600 transition-colors">
-                <Instagram size={18} />
+                <FaInstagramSquare size={18} />
               </a>
               <a href="#" className="p-2 bg-slate-800 rounded-lg text-slate-400 hover:text-white hover:bg-blue-700 transition-colors">
-                <Linkedin size={18} />
+                <FaLinkedin size={18} />
               </a>
             </div>
           </div>
@@ -73,7 +77,7 @@ export default function Footer() {
             &copy; {new Date().getFullYear()} DK Host Experts. All rights reserved. Built for conversion and performance.
           </p>
         </div>
-      </div> */}
+      </div>
     </footer>
   );
 }

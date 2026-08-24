@@ -10,7 +10,7 @@ export const hostingProviders = [
     price: "2.95",
     rating: 4.8,
     features: ["Free Domain for 1st Year", "Free SSL Certificate", "1-Click WordPress Install"],
-    link: "#ref=bluehost",
+    link: "https://bluehost.sjv.io/c/7060687/840619/11352",
     recommended: true
   },
   {
@@ -54,7 +54,22 @@ export const hostingProviders = [
     features: ["Turbo Servers", "Free Site Migration", "Anytime Money Back"],
     link: "#ref=a2hosting",
     recommended: false
-  }
+  },
+  {
+    id: 4,
+    name: "Bluehost shared hosting",
+    logo: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Bluehost_logo.svg",
+    description: "Best web hosting for beginners and WordPress sites.",
+    uptime: "99.98%",
+    speed: "400ms",
+    support: "24/7 Live Chat",
+    price: "2.95",
+    rating: 5,
+    features: ["Free Domain for 1st Year", "Free SSL Certificate", "1-Click WordPress Install"],
+    link: "https://bluehost.sjv.io/c/7060687/1949499/11352",
+    recommended: true
+  },
+
 ];
 
 export const blogPosts = [

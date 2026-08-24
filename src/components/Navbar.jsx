@@ -11,7 +11,7 @@ export default function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 10);
+      setIsScrolled(window.scrollY > 1);
     };
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
@@ -45,9 +45,9 @@ export default function Navbar() {
               <Link
                 key={link.name}
                 to={link.path}
-                className={`text-sm font-medium transition-colors hover:text-blue-600 ${location.pathname === link.path
+                className={`text-sm  transition-colors hover:text-blue-600 ${location.pathname === link.path
                   ? "text-blue-600"
-                  : isScrolled ? "text-slate-600" : "text-white/90"
+                  : isScrolled ? "text-slate-600" : "text-gray-400"
                   }`}
               >
                 {link.name}
